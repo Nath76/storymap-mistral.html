@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Storymap : Veille agricole et alimentaire</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-12">
+                <h1 class="text-center my-4">Veille publique sur l’agriculture, l’alimentation et la forêt</h1>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-12">
+                <!-- Onglets principaux -->
+                <ul class="nav nav-tabs" id="mainTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="bibliometrie-tab" data-bs-toggle="tab" data-bs-target="#bibliometrie" type="button" role="tab">Analyse bibliométrique</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="etudes-cas-tab" data-bs-toggle="tab" data-bs-target="#etudes-cas" type="button" role="tab">Études de cas</button>
+                    </li>
+                </ul>
+                <!-- Contenu des onglets -->
+                <div class="tab-content" id="mainTabsContent">
+                    <!-- Onglet Analyse bibliométrique -->
+                    <div class="tab-pane fade show active" id="bibliometrie" role="tabpanel">
+                        <div class="row my-4">
+                            <div class="col-12">
+                                <h2>Analyse bibliométrique</h2>
+                                <p>
+                                    Cette section présente les résultats de l'analyse bibliométrique des publications scientifiques sur la veille agricole et alimentaire.
+                                </p>
+                                <!-- Intégration de l'iframe pour l'analyse bibliométrique -->
+                                <div class="iframe-container">
+                                    <iframe
+                                        src="https://ton-url-iframe-bibliometrie-ici"
+                                        width="100%"
+                                        height="600"
+                                        frameborder="0"
+                                        allowfullscreen>
+                                    </iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Onglet Études de cas -->
+                    <div class="tab-pane fade" id="etudes-cas" role="tabpanel">
+                        <!-- Sous-onglets pour les études de cas -->
+                        <ul class="nav nav-tabs my-3" id="etudesCasTabs" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="etats-unis-tab" data-bs-toggle="tab" data-bs-target="#etats-unis" type="button" role="tab">États-Unis</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="canada-tab" data-bs-toggle="tab" data-bs-target="#canada" type="button" role="tab">Canada</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="royaume-uni-tab" data-bs-toggle="tab" data-bs-target="#royaume-uni" type="button" role="tab">Royaume-Uni</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="espagne-tab" data-bs-toggle="tab" data-bs-target="#espagne" type="button" role="tab">Espagne</button>
+                            </li>
+                        </ul>
+                        <!-- Contenu des sous-onglets -->
+                        <div class="tab-content" id="etudesCasTabsContent">
+                            <!-- États-Unis -->
+                            <div class="tab-pane fade show active" id="etats-unis" role="tabpanel">
+                                <h3>États-Unis</h3>
+                                <p>Description de la veille aux États-Unis...</p>
+                                <div class="iframe-container">
+                                    <iframe
+                                        src="https://ton-url-iframe-etats-unis-ici"
+                                        width="100%"
+                                        height="600"
+                                        frameborder="0"
+                                        allowfullscreen>
+                                    </iframe>
+                                </div>
+                            </div>
+                            <!-- Canada -->
+                            <div class="tab-pane fade" id="canada" role="tabpanel">
+                                <h3>Canada</h3>
+                                <p>Description de la veille au Canada...</p>
+                                <div class="iframe-container">
+                                    <iframe
+                                        src="https://ton-url-iframe-canada-ici"
+                                        width="100%"
+                                        height="600"
+                                        frameborder="0"
+                                        allowfullscreen>
+                                    </iframe>
+                                </div>
+                            </div>
+                            <!-- Royaume-Uni -->
+                            <div class="tab-pane fade" id="royaume-uni" role="tabpanel">
+                                <h3>Royaume-Uni</h3>
+                                <p>Description de la veille au Royaume-Uni...</p>
+                                <div class="iframe-container">
+                                    <iframe
+                                        src="https://ton-url-iframe-royaume-uni-ici"
+                                        width="100%"
+                                        height="600"
+                                        frameborder="0"
+                                        allowfullscreen>
+                                    </iframe>
+                                </div>
+                            </div>
+                            <!-- Espagne -->
+                            <div class="tab-pane fade" id="espagne" role="tabpanel">
+                                <h3>Espagne</h3>
+                                <p>Description de la veille en Espagne...</p>
+                                <div class="iframe-container">
+                                    <iframe
+                                        src="https://ton-url-iframe-espagne-ici"
+                                        width="100%"
+                                        height="600"
+                                        frameborder="0"
+                                        allowfullscreen>
+                                    </iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
